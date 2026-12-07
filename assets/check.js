@@ -27,9 +27,9 @@
     if (words.some((w) => KEYS.some((k) => w.includes(k)))) return 'keyboard';
     const long = words.filter((w) => w.length > 2);
     const noVowel = long.filter((w) => !/[aeiouyäöü]/.test(w)).length;
-    if (long.length && noVowel / long.length > 0.3) return 'vowels';
+    if (long.length >= 3 && noVowel / long.length > 0.3) return 'vowels';
     if (words.length >= 5 && new Set(words).size / words.length < 0.5) return 'same';
-    if (words.length >= 4 && !words.some((w) => FUNC.has(w))) return 'func';
+    if (words.length >= 8 && !/[,;\n]/.test(text) && !words.some((w) => FUNC.has(w))) return 'func';
     if (words.length >= 3 && words.every((w) => w.length === 1)) return 'letters';
     return '';
   }
