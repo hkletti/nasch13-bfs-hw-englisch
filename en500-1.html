@@ -30,6 +30,7 @@
 <div class="card">
   <h2><span class="n">1</span> My sprint goal</h2>
   <p><span class="verb">Write</span> one sentence: What do you want to be able to do in English at the end of this unit?</p>
+  <div class="how no-print"><b>So geht's:</b><span>✏️ Schreiben</span></div>
   <textarea data-k="ziel" placeholder="At the end of this unit I can …"></textarea>
   <label class="f">I am looking forward to …</label>
   <input type="text" data-k="freu">
@@ -38,12 +39,13 @@
 <div class="card sprint">
   <h2><span class="n">2</span> Estimate my sprint backlog</h2>
   <p><span class="verb">Estimate</span> each task with points: 1 = quick, 21 = a lot of work. The sum is your start value.</p>
+  <div class="how no-print"><b>So geht's:</b><span>👆 Auswählen</span></div>
   <div class="tw"><table class="t">
     <tr><th>Task</th><th>Points</th></tr>
-    <tr><td><b>EN5-01</b> Travel jobs & listening</td><td><select data-k="p1" class="pp"><option></option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
-    <tr><td><b>EN5-02</b> Grammar: passive</td><td><select data-k="p2" class="pp"><option></option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
-    <tr><td><b>EN5-03</b> Booking, meetings & mediation</td><td><select data-k="p3" class="pp"><option></option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
-    <tr><td><b>LC</b> Lerncheck Unit 5</td><td><select data-k="p4" class="pp"><option></option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
+    <tr><td><b>EN5-01</b> Travel jobs & listening</td><td><select data-k="p1" class="pp"><option value="">wählen …</option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
+    <tr><td><b>EN5-02</b> Grammar: passive</td><td><select data-k="p2" class="pp"><option value="">wählen …</option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
+    <tr><td><b>EN5-03</b> Booking, meetings & mediation</td><td><select data-k="p3" class="pp"><option value="">wählen …</option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
+    <tr><td><b>LC</b> Lerncheck Unit 5</td><td><select data-k="p4" class="pp"><option value="">wählen …</option><option>1</option><option>3</option><option>5</option><option>8</option><option>13</option><option>21</option></select></td></tr>
     <tr><th>Sum</th><th><span id="psum">0</span> points</th></tr>
   </table></div>
 </div>
@@ -51,6 +53,7 @@
 <div class="card">
   <h2><span class="n">3</span> Burndown every week</h2>
   <p><span class="verb">Enter</span> your sum at “Start”. Every Friday, <span class="verb">enter</span> how many points are still open. If your line is above the dashed line, ask for help early.</p>
+  <div class="how no-print"><b>So geht's:</b><span>🔢 Zahl eintragen</span></div>
   <div class="bd-grid" data-burndown>
     <div><label>Start</label><input type="number" inputmode="numeric" data-k="bd0" data-bd="0"></div>
     <div><label>Wk 1</label><input type="number" inputmode="numeric" data-k="bd1" data-bd="1"></div>
@@ -65,6 +68,7 @@
 
 <div class="card">
   <h2><span class="n">4</span> Stand-up (every week, 1 minute, in English!)</h2>
+  <div class="how no-print"><b>So geht's:</b><span>✏️ Schreiben</span></div>
   <label class="f">What did I finish? · I finished …</label>
   <textarea data-k="su1"></textarea>
   <label class="f">What will I do next? · Next I am going to …</label>
@@ -75,12 +79,13 @@
 
 <div class="card proof">
   <h2><span class="n">5</span> Self-reflection at the end of the sprint</h2>
+  <div class="how no-print"><b>So geht's:</b><span>✏️ Schreiben</span><span>👆 Auswählen</span><span>🙋 Zeigen und Kürzel holen</span></div>
   <label class="f">👍 What went well?</label>
   <textarea data-k="r1"></textarea>
   <label class="f">🔧 What will I do differently next time?</label>
   <textarea data-k="r2"></textarea>
   <label class="f">⭐ Did I reach my sprint goal?</label>
-  <select data-k="r3"><option></option><option>yes</option><option>partly</option><option>not yet</option></select>
+  <select data-k="r3"><option value="">wählen …</option><option>yes</option><option>partly</option><option>not yet</option></select>
   <label class="f">Checked by (teacher’s initials)</label>
   <input type="text" data-k="kz" placeholder="Initials">
 </div>
